@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detector de Accidentes de Tránsito</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 880px; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.5rem; }
+  .tarjeta { border: 1px solid #8884; border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0; }
+  .subir { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+  button { padding: .5rem 1.1rem; border-radius: 8px; border: none; background: #2563eb; color: #fff; cursor: pointer; font-size: 1rem; }
+  button:hover { background: #1d4ed8; }
+  table { width: 100%; border-collapse: collapse; margin-top: .5rem; }
+  th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid #8883; font-size: .95rem; }
+  .estado-completado { color: #16a34a; font-weight: 600; }
+  .estado-procesando { color: #d97706; font-weight: 600; }
+  .estado-error { color: #dc2626; font-weight: 600; }
+  .choque { color: #dc2626; font-weight: 700; }
+  .casi { color: #d97706; font-weight: 700; }
+  .ok { color: #16a34a; font-weight: 700; }
+  progress { width: 140px; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+  <h1>🚗💥 Detector de Accidentes de Tránsito</h1>
+  <p>Sube un video de cámara de vigilancia (<code>.mp4</code>) y el sistema detectará
+     <strong>choques</strong> y <strong>casi-choques</strong> entre vehículos usando
+     YOLOv8 + seguimiento ByteTrack + análisis de trayectorias.</p>
+
+  <div class="tarjeta">
+    <form class="subir" action="/subir" method="post" enctype="multipart/form-data">
+      <input type="file" name="video" accept=".mp4,.avi,.mov,.mkv" required>
+      <button type="submit">Analizar video</button>
+    </form>
+    <p style="font-size:.85rem;opacity:.7">También puedes copiar los videos directamente a la
+       carpeta <code>videos_entrada/</code> y ejecutar <code>python analizar_video.py</code>.</p>
+  </div>
+
+  <div class="tarjeta">
+    <h2 style="font-size:1.1rem">Análisis</h2>
+    <table id="tabla">
+      <thead>
+        <tr><th>Video</th><th>Estado</th><th>Progreso</th><th>Resultado</th><th>Descargas</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="vacio" style="opacity:.6">Aún no se ha analizado ningún video.</p>
+  </div>
+
+<script>
+async function refrescar() {
+  const r = await fetch('/estado');
+  const trabajos = await r.json();
+  const cuerpo = document.querySelector('#tabla tbody');
+  const ids = Object.keys(trabajos);
+  document.getElementById('vacio').style.display = ids.length ? 'none' : 'block';
+  cuerpo.innerHTML = '';
+  for (const id of ids.reverse()) {
+    const t = trabajos[id];
+    const fila = document.createElement('tr');
+    let resultado = '—', descargas = '—';
+    if (t.estado === 'completado' && t.resumen) {
+      const c = t.resumen.choques, cc = t.resumen.casi_choques;
+      resultado = (c ? `<span class="choque">🚨 ${c} choque(s)</span> ` : '') +
+                  (cc ? `<span class="casi">⚠️ ${cc} casi-choque(s)</span>` : '') ||
+                  '<span class="ok">✅ sin incidentes</span>';
+      const va = t.resumen.video_anotado.split('/').pop();
+      const rep = t.resumen.reporte.split('/').pop();
+      descargas = `<a href="/resultados/${va}">video anotado</a> · <a href="/resultados/${rep}">reporte JSON</a>`;
+    } else if (t.estado === 'error') {
+      resultado = t.error;
+    }
+    fila.innerHTML = `<td>${t.video}</td>
+      <td class="estado-${t.estado}">${t.estado.replace('_',' ')}</td>
+      <td><progress max="100" value="${t.progreso}"></progress> ${t.progreso}%</td>
+      <td>${resultado}</td><td>${descargas}</td>`;
+    cuerpo.appendChild(fila);
+  }
+}
+refrescar();
+setInterval(refrescar, 2000);
+</script>
+</body>
+</html>
