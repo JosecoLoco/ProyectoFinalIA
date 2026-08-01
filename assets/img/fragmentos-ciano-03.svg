@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-fragmentos-ciano-03-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#D8E6F0"/>
+      <stop offset="1" stop-color="#7FA6C6"/>
+    </linearGradient>
+    <radialGradient id="v-fragmentos-ciano-03-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#0E2233" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0E2233" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-fragmentos-ciano-03-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-fragmentos-ciano-03-svg)"/><rect width="900" height="900" fill="#17457A" opacity="0.92"/><path d="M 826.1 497.7 Q 826.1 497.7 747.3 598.3 Q 668.5 698.9 555.3 720.7 Q 442.0 742.6 313.9 708.6 Q 185.8 674.7 203.7 523.9 Q 221.6 373.1 328.5 258.9 Q 435.4 144.7 529.4 259.1 Q 623.4 373.5 724.8 435.6 Z" fill="#FFFFFF" opacity="0.35"/><path d="M 734.9 629.8 Q 734.9 629.8 621.0 717.8 Q 507.1 805.8 409.9 864.9 Q 312.7 924.0 187.2 853.8 Q 61.8 783.6 119.4 660.7 Q 177.0 537.8 232.7 370.3 Q 288.5 202.8 431.0 279.2 Q 573.5 355.5 654.2 492.7 Z" fill="#FFFFFF" opacity="0.40"/><path d="M 875.0 420.6 Q 875.0 420.6 858.2 504.8 Q 841.5 589.0 728.1 669.9 Q 614.8 750.8 513.1 657.9 Q 411.4 565.1 377.5 427.2 Q 343.5 289.3 486.2 223.1 Q 628.9 156.9 748.9 166.5 Q 868.8 176.1 871.9 298.4 Z" fill="#FFFFFF" opacity="0.38"/><rect x="72" y="72" width="756" height="756" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.35"/><rect width="900" height="900" fill="url(#v-fragmentos-ciano-03-svg)"/><rect width="900" height="900" filter="url(#n-fragmentos-ciano-03-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#0E2233" opacity="0.55">CIANOTIPIA 03</text>
+</svg>

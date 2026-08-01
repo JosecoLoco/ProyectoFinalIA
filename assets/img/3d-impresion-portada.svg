@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-3d-impresion-portada-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F1EBDF"/>
+      <stop offset="1" stop-color="#DCCDB4"/>
+    </linearGradient>
+    <radialGradient id="v-3d-impresion-portada-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#2A4257" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2A4257" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-3d-impresion-portada-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-3d-impresion-portada-svg)"/><path d="M 537.4 602.6 Q 537.4 602.6 507.8 682.7 Q 478.2 762.8 380.1 767.5 Q 282.1 772.1 228.2 724.5 Q 174.3 676.8 157.9 599.4 Q 141.6 522.0 218.5 480.6 Q 295.3 439.2 359.7 465.3 Q 424.1 491.4 480.8 547.0 Z" fill="#DCCDB4" opacity="0.36"/><path d="M 660.4 558.6 Q 660.4 558.6 620.4 624.9 Q 580.4 691.2 491.0 788.2 Q 401.6 885.1 309.9 774.4 Q 218.2 663.6 209.4 558.2 Q 200.7 452.7 311.1 375.6 Q 421.4 298.4 522.5 333.2 Q 623.6 367.9 642.0 463.3 Z" fill="#A9C0D0" opacity="0.47"/><path d="M 983.0 167.4 Q 983.0 167.4 941.7 246.2 Q 900.4 325.1 831.3 295.3 Q 762.2 265.6 686.4 259.5 Q 610.6 253.4 656.3 190.7 Q 702.1 128.0 725.7 73.9 Q 749.4 19.9 830.6 25.7 Q 911.8 31.6 947.4 99.5 Z" fill="#2A4257" opacity="0.25"/><path d="M 629.7 462.9 Q 629.7 462.9 605.1 524.2 Q 580.5 585.4 513.2 606.3 Q 445.9 627.2 422.0 561.2 Q 398.2 495.2 376.7 454.4 Q 355.2 413.5 403.0 376.3 Q 450.8 339.1 521.0 323.5 Q 591.2 307.9 610.4 385.4 Z" fill="#A9C0D0" opacity="0.43"/><rect width="1100" height="760" fill="url(#v-3d-impresion-portada-svg)"/><rect width="1100" height="760" filter="url(#n-3d-impresion-portada-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#2A4257" opacity="0.55">3D · IMPRESION</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-editorial-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-editorial-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-editorial-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-reevolucion-editorial-01-svg)"/><g opacity="0.28"><line x1="0.0" y1="0" x2="275.0" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="78.6" y1="0" x2="314.3" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="157.1" y1="0" x2="353.6" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="235.7" y1="0" x2="392.9" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="314.3" y1="0" x2="432.1" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="392.9" y1="0" x2="471.4" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="471.4" y1="0" x2="510.7" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="550.0" y1="0" x2="550.0" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="628.6" y1="0" x2="589.3" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="707.1" y1="0" x2="628.6" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="785.7" y1="0" x2="667.9" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="864.3" y1="0" x2="707.1" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="942.9" y1="0" x2="746.4" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="1021.4" y1="0" x2="785.7" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="1100.0" y1="0" x2="825.0" y2="760" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="0.0" x2="1100" y2="53.2" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="69.1" x2="1100" y2="111.9" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="138.2" x2="1100" y2="170.7" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="207.3" x2="1100" y2="229.4" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="276.4" x2="1100" y2="288.1" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="345.5" x2="1100" y2="346.8" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="414.5" x2="1100" y2="405.6" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="483.6" x2="1100" y2="464.3" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="552.7" x2="1100" y2="523.0" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="621.8" x2="1100" y2="581.7" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="690.9" x2="1100" y2="640.5" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="760.0" x2="1100" y2="699.2" stroke="#1B3247" stroke-width="1"/></g><path d="M 992.0 508.8 Q 992.0 508.8 964.3 608.2 Q 936.7 707.7 835.7 715.4 Q 734.7 723.0 652.6 672.5 Q 570.4 622.0 599.8 531.4 Q 629.1 440.8 679.3 362.7 Q 729.4 284.6 811.1 316.2 Q 892.8 347.7 942.4 428.3 Z" fill="#7FA8C6" opacity="0.42"/><rect width="1100" height="760" fill="url(#v-reevolucion-editorial-01-svg)"/><rect width="1100" height="760" filter="url(#n-reevolucion-editorial-01-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#1B3247" opacity="0.55">EDITORIAL 01</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1000" width="760" height="1000" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-mood-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-mood-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-mood-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="760" height="1000" fill="url(#g-reevolucion-mood-01-svg)"/><g opacity="0.28"><line x1="0.0" y1="0" x2="190.0" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="54.3" y1="0" x2="217.1" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="108.6" y1="0" x2="244.3" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="162.9" y1="0" x2="271.4" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="217.1" y1="0" x2="298.6" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="271.4" y1="0" x2="325.7" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="325.7" y1="0" x2="352.9" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="380.0" y1="0" x2="380.0" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="434.3" y1="0" x2="407.1" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="488.6" y1="0" x2="434.3" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="542.9" y1="0" x2="461.4" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="597.1" y1="0" x2="488.6" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="651.4" y1="0" x2="515.7" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="705.7" y1="0" x2="542.9" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="760.0" y1="0" x2="570.0" y2="1000" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="0.0" x2="760" y2="70.0" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="90.9" x2="760" y2="147.3" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="181.8" x2="760" y2="224.5" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="272.7" x2="760" y2="301.8" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="363.6" x2="760" y2="379.1" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="454.5" x2="760" y2="456.4" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="545.5" x2="760" y2="533.6" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="636.4" x2="760" y2="610.9" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="727.3" x2="760" y2="688.2" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="818.2" x2="760" y2="765.5" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="909.1" x2="760" y2="842.7" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="1000.0" x2="760" y2="920.0" stroke="#1B3247" stroke-width="1"/></g><path d="M 710.0 766.2 Q 710.0 766.2 672.3 838.3 Q 634.7 910.4 548.8 915.9 Q 462.9 921.5 426.6 875.2 Q 390.2 828.9 361.5 753.9 Q 332.8 678.9 404.6 665.7 Q 476.5 652.4 523.0 670.9 Q 569.5 689.3 639.7 727.7 Z" fill="#7FA8C6" opacity="0.42"/><rect width="760" height="1000" fill="url(#v-reevolucion-mood-01-svg)"/><rect width="760" height="1000" filter="url(#n-reevolucion-mood-01-svg)" opacity="0.30"/><text x="34" y="973" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.6" fill="#1B3247" opacity="0.55">MOOD 01</text>
+</svg>

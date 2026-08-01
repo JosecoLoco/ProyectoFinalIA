@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-fragmentos-objeto-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F1EBDF"/>
+      <stop offset="1" stop-color="#DCCDB4"/>
+    </linearGradient>
+    <radialGradient id="v-fragmentos-objeto-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#2A4257" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2A4257" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-fragmentos-objeto-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-fragmentos-objeto-02-svg)"/><circle cx="450" cy="558" r="378" fill="#A9C0D0" opacity="0.55"/><circle cx="450" cy="558" r="234" fill="#2A4257" opacity="0.45"/><rect x="0" y="558" width="900" height="342" fill="#DCCDB4" opacity="0.6"/><rect width="900" height="900" fill="url(#v-fragmentos-objeto-02-svg)"/><rect width="900" height="900" filter="url(#n-fragmentos-objeto-02-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#2A4257" opacity="0.55">OBJETO 02</text>
+</svg>

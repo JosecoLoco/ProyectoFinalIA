@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-styling-01-proceso-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-styling-01-proceso-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-styling-01-proceso-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-styling-01-proceso-01-svg)"/><path d="M 777.9 400.6 Q 777.9 400.6 715.3 464.0 Q 652.7 527.3 562.5 577.8 Q 472.2 628.3 438.9 541.4 Q 405.6 454.4 393.9 394.4 Q 382.2 334.4 437.9 283.9 Q 493.6 233.3 555.5 262.3 Q 617.5 291.3 697.7 346.0 Z" fill="#C6DCEA" opacity="0.25"/><path d="M 815.4 249.2 Q 815.4 249.2 735.3 316.9 Q 655.2 384.6 566.9 435.3 Q 478.6 486.0 351.9 432.8 Q 225.1 379.6 211.1 218.4 Q 197.1 57.2 342.3 70.5 Q 487.5 83.8 624.1 7.6 Q 760.7 -68.6 788.0 90.3 Z" fill="#7FA8C6" opacity="0.54"/><path d="M 1053.2 462.0 Q 1053.2 462.0 1013.6 575.9 Q 974.1 689.8 864.7 654.5 Q 755.2 619.2 646.5 600.5 Q 537.8 581.8 549.9 456.3 Q 562.0 330.8 645.0 238.3 Q 728.0 145.8 850.0 194.5 Q 972.0 243.1 1012.6 352.6 Z" fill="#1B3247" opacity="0.42"/><path d="M 863.5 574.7 Q 863.5 574.7 775.2 655.5 Q 686.8 736.3 583.5 789.9 Q 480.1 843.4 412.5 754.5 Q 344.9 665.5 340.1 558.3 Q 335.3 451.2 416.7 412.2 Q 498.1 373.2 603.0 357.9 Q 707.8 342.5 785.6 458.6 Z" fill="#7FA8C6" opacity="0.39"/><rect width="1100" height="760" fill="url(#v-styling-01-proceso-01-svg)"/><rect width="1100" height="760" filter="url(#n-styling-01-proceso-01-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#1B3247" opacity="0.55">PROCESO</text>
+</svg>

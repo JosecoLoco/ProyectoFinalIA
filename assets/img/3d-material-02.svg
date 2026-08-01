@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-3d-material-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-3d-material-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-3d-material-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-3d-material-02-svg)"/><path d="M 1018.2 592.0 Q 1018.2 592.0 944.4 682.3 Q 870.5 772.5 745.3 814.0 Q 620.2 855.4 472.8 815.9 Q 325.5 776.5 395.1 638.2 Q 464.6 500.0 546.1 376.4 Q 627.6 252.9 774.3 265.2 Q 921.0 277.6 969.6 434.8 Z" fill="#C6DCEA" opacity="0.46"/><path d="M 894.4 700.5 Q 894.4 700.5 886.6 864.3 Q 878.8 1028.1 730.1 970.6 Q 581.4 913.0 485.6 875.4 Q 389.8 837.8 399.8 707.5 Q 409.8 577.1 493.1 467.4 Q 576.5 357.8 706.0 410.9 Q 835.6 463.9 865.0 582.2 Z" fill="#7FA8C6" opacity="0.42"/><path d="M 889.0 382.6 Q 889.0 382.6 833.2 448.8 Q 777.5 515.0 688.8 540.0 Q 600.2 565.1 509.7 521.9 Q 419.2 478.7 446.9 392.6 Q 474.6 306.6 543.9 261.6 Q 613.1 216.6 682.2 239.0 Q 751.3 261.4 820.1 322.0 Z" fill="#1B3247" opacity="0.35"/><path d="M 765.6 275.8 Q 765.6 275.8 772.4 442.1 Q 779.2 608.5 623.0 592.8 Q 466.7 577.0 360.6 497.1 Q 254.5 417.1 289.0 302.2 Q 323.6 187.2 391.7 31.2 Q 459.7 -124.9 613.3 -74.9 Q 766.9 -24.9 766.2 125.5 Z" fill="#7FA8C6" opacity="0.26"/><rect width="900" height="900" fill="url(#v-3d-material-02-svg)"/><rect width="900" height="900" filter="url(#n-3d-material-02-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#1B3247" opacity="0.55">MATERIAL · TPU</text>
+</svg>

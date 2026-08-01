@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1000" width="760" height="1000" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-boceto-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F1EBDF"/>
+      <stop offset="1" stop-color="#DCCDB4"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-boceto-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#2A4257" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2A4257" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-boceto-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="760" height="1000" fill="url(#g-reevolucion-boceto-01-svg)"/><rect x="418" y="0" width="342" height="1000" fill="#DCCDB4" opacity="0.45"/><rect x="0" y="550" width="760" height="60" fill="#2A4257" opacity="0.30"/><ellipse cx="258" cy="240" rx="99" ry="115" fill="#2A4257" opacity="0.60"/><path d="M 106 1000 Q 137 380 258 360 Q 395 400 426 1000 Z" fill="#A9C0D0" opacity="0.68"/><circle cx="578" cy="300" r="84" fill="#A9C0D0" opacity="0.40"/><rect width="760" height="1000" fill="url(#v-reevolucion-boceto-01-svg)"/><rect width="760" height="1000" filter="url(#n-reevolucion-boceto-01-svg)" opacity="0.30"/><text x="34" y="973" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.6" fill="#2A4257" opacity="0.55">BOCETO 01</text>
+</svg>

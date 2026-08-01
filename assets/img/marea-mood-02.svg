@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-marea-mood-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#E3EEF5"/>
+      <stop offset="1" stop-color="#A8C9DE"/>
+    </linearGradient>
+    <radialGradient id="v-marea-mood-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#22415B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22415B" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-marea-mood-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-marea-mood-02-svg)"/><path d="M 748.9 440.2 Q 748.9 440.2 704.7 513.5 Q 660.5 586.9 578.5 618.5 Q 496.4 650.1 420.9 594.8 Q 345.5 539.6 389.9 464.6 Q 434.3 389.7 473.2 370.6 Q 512.0 351.4 572.3 342.1 Q 632.5 332.8 690.7 386.5 Z" fill="#A8C9DE" opacity="0.31"/><path d="M 988.4 477.0 Q 988.4 477.0 959.6 532.5 Q 930.8 587.9 868.9 628.4 Q 807.1 668.9 748.7 609.4 Q 690.4 549.9 703.6 478.1 Q 716.9 406.3 766.4 360.8 Q 815.8 315.4 879.4 326.5 Q 943.0 337.6 965.7 407.3 Z" fill="#5F8FB4" opacity="0.20"/><path d="M 975.1 154.0 Q 975.1 154.0 914.1 204.4 Q 853.1 254.8 778.4 311.9 Q 703.7 369.0 658.8 296.4 Q 613.9 223.8 592.2 136.6 Q 570.5 49.3 640.6 12.3 Q 710.6 -24.8 778.3 19.7 Q 846.0 64.2 910.6 109.1 Z" fill="#22415B" opacity="0.26"/><path d="M 534.5 235.9 Q 534.5 235.9 488.8 373.3 Q 443.2 510.7 320.4 464.7 Q 197.7 418.7 103.3 384.1 Q 9.0 349.5 23.6 247.0 Q 38.2 144.5 108.8 92.1 Q 179.5 39.7 260.1 67.2 Q 340.8 94.7 437.6 165.3 Z" fill="#5F8FB4" opacity="0.20"/><rect width="1100" height="760" fill="url(#v-marea-mood-02-svg)"/><rect width="1100" height="760" filter="url(#n-marea-mood-02-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#22415B" opacity="0.55">MOOD 02</text>
+</svg>

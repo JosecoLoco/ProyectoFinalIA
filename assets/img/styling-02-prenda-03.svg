@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-styling-02-prenda-03-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#D8E6F0"/>
+      <stop offset="1" stop-color="#7FA6C6"/>
+    </linearGradient>
+    <radialGradient id="v-styling-02-prenda-03-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#0E2233" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0E2233" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-styling-02-prenda-03-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-styling-02-prenda-03-svg)"/><circle cx="468" cy="144" r="324" fill="#0E2233" opacity="0.48"/><path d="M 0 900 Q 90 450 414 414 Q 774 468 900 774 L 900 900 Z" fill="#2E5F8A" opacity="0.70"/><path d="M 495 900 Q 540 594 702 576 L 774 900 Z" fill="#0E2233" opacity="0.32"/><rect width="900" height="900" fill="url(#v-styling-02-prenda-03-svg)"/><rect width="900" height="900" filter="url(#n-styling-02-prenda-03-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#0E2233" opacity="0.55">PRENDA 03</text>
+</svg>

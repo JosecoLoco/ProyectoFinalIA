@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-3d-render-03-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#DCE9F2"/>
+      <stop offset="1" stop-color="#93B9D4"/>
+    </linearGradient>
+    <radialGradient id="v-3d-render-03-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#14293C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#14293C" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-3d-render-03-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-3d-render-03-svg)"/><path d="M 784.2 208.7 Q 784.2 208.7 789.5 341.3 Q 794.7 473.8 673.9 495.4 Q 553.0 516.9 490.6 417.1 Q 428.1 317.3 415.1 207.4 Q 402.0 97.5 477.5 37.7 Q 552.9 -22.0 670.8 -8.7 Q 788.7 4.7 786.5 106.7 Z" fill="#93B9D4" opacity="0.48"/><path d="M 572.7 452.2 Q 572.7 452.2 488.3 554.5 Q 403.9 656.9 277.8 749.8 Q 151.7 842.8 82.2 706.6 Q 12.6 570.4 5.0 453.4 Q -2.6 336.4 94.9 260.5 Q 192.4 184.7 302.1 206.8 Q 411.9 228.9 492.3 340.5 Z" fill="#3F719B" opacity="0.48"/><path d="M 596.3 192.7 Q 596.3 192.7 543.4 300.0 Q 490.6 407.4 375.8 479.1 Q 261.1 550.9 190.8 424.7 Q 120.5 298.5 92.6 183.0 Q 64.7 67.6 160.8 -73.4 Q 256.9 -214.4 368.6 -96.6 Q 480.2 21.2 538.3 106.9 Z" fill="#14293C" opacity="0.40"/><path d="M 511.0 587.5 Q 511.0 587.5 422.7 668.2 Q 334.5 748.9 246.1 776.7 Q 157.6 804.5 76.4 751.0 Q -4.8 697.6 -41.6 558.6 Q -78.4 419.7 37.9 372.5 Q 154.2 325.3 236.8 401.5 Q 319.3 477.7 415.2 532.6 Z" fill="#3F719B" opacity="0.52"/><rect width="900" height="900" fill="url(#v-3d-render-03-svg)"/><rect width="900" height="900" filter="url(#n-3d-render-03-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#14293C" opacity="0.55">RENDER 03</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-mood-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F1EBDF"/>
+      <stop offset="1" stop-color="#DCCDB4"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-mood-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#2A4257" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2A4257" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-mood-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-reevolucion-mood-02-svg)"/><path d="M 883.7 381.3 Q 883.7 381.3 793.6 487.3 Q 703.6 593.3 604.4 558.4 Q 505.2 523.4 424.2 493.2 Q 343.2 462.9 299.9 342.7 Q 256.5 222.5 363.0 167.3 Q 469.5 112.2 585.8 145.3 Q 702.1 178.5 792.9 279.9 Z" fill="#DCCDB4" opacity="0.39"/><path d="M 450.0 156.6 Q 450.0 156.6 428.8 275.9 Q 407.5 395.2 299.8 378.2 Q 192.0 361.3 134.4 298.8 Q 76.7 236.4 57.9 140.5 Q 39.1 44.6 105.8 -18.0 Q 172.4 -80.5 273.9 -48.9 Q 375.5 -17.4 412.8 69.6 Z" fill="#A9C0D0" opacity="0.36"/><path d="M 954.5 383.9 Q 954.5 383.9 903.7 448.9 Q 852.8 513.9 776.6 547.5 Q 700.4 581.1 642.2 524.4 Q 583.9 467.7 554.6 364.9 Q 525.2 262.1 615.5 252.1 Q 705.8 242.0 770.5 263.3 Q 835.2 284.6 894.8 334.3 Z" fill="#2A4257" opacity="0.44"/><path d="M 1002.2 407.6 Q 1002.2 407.6 945.1 451.8 Q 888.0 495.9 846.2 493.4 Q 804.3 491.0 744.3 484.9 Q 684.2 478.7 705.6 419.6 Q 727.0 360.4 757.0 309.9 Q 787.0 259.4 841.4 293.5 Q 895.8 327.5 949.0 367.6 Z" fill="#A9C0D0" opacity="0.22"/><rect width="1100" height="760" fill="url(#v-reevolucion-mood-02-svg)"/><rect width="1100" height="760" filter="url(#n-reevolucion-mood-02-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#2A4257" opacity="0.55">MOOD 02</text>
+</svg>

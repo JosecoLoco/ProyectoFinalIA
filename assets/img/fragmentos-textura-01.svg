@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-fragmentos-textura-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-fragmentos-textura-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-fragmentos-textura-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-fragmentos-textura-01-svg)"/><g opacity="0.28"><line x1="0.0" y1="0" x2="225.0" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="64.3" y1="0" x2="257.1" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="128.6" y1="0" x2="289.3" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="192.9" y1="0" x2="321.4" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="257.1" y1="0" x2="353.6" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="321.4" y1="0" x2="385.7" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="385.7" y1="0" x2="417.9" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="450.0" y1="0" x2="450.0" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="514.3" y1="0" x2="482.1" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="578.6" y1="0" x2="514.3" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="642.9" y1="0" x2="546.4" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="707.1" y1="0" x2="578.6" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="771.4" y1="0" x2="610.7" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="835.7" y1="0" x2="642.9" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="900.0" y1="0" x2="675.0" y2="900" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="0.0" x2="900" y2="63.0" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="81.8" x2="900" y2="132.5" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="163.6" x2="900" y2="202.1" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="245.5" x2="900" y2="271.6" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="327.3" x2="900" y2="341.2" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="409.1" x2="900" y2="410.7" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="490.9" x2="900" y2="480.3" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="572.7" x2="900" y2="549.8" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="654.5" x2="900" y2="619.4" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="736.4" x2="900" y2="688.9" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="818.2" x2="900" y2="758.5" stroke="#1B3247" stroke-width="1"/><line x1="0" y1="900.0" x2="900" y2="828.0" stroke="#1B3247" stroke-width="1"/></g><path d="M 757.8 359.4 Q 757.8 359.4 757.3 521.1 Q 756.8 682.7 611.8 667.7 Q 466.7 652.7 330.2 591.2 Q 193.6 529.6 258.3 393.0 Q 322.9 256.4 408.4 220.2 Q 493.8 184.1 633.5 104.2 Q 773.2 24.4 765.5 191.9 Z" fill="#7FA8C6" opacity="0.42"/><rect width="900" height="900" fill="url(#v-fragmentos-textura-01-svg)"/><rect width="900" height="900" filter="url(#n-fragmentos-textura-01-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#1B3247" opacity="0.55">TEXTURA · LINO</text>
+</svg>

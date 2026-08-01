@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-ref-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#E3EEF5"/>
+      <stop offset="1" stop-color="#A8C9DE"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-ref-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#22415B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22415B" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-ref-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-reevolucion-ref-02-svg)"/><path d="M 662.2 428.9 Q 662.2 428.9 625.1 574.8 Q 588.1 720.6 399.5 763.9 Q 210.8 807.2 121.2 677.7 Q 31.5 548.2 12.4 412.4 Q -6.8 276.6 105.2 154.4 Q 217.1 32.2 383.0 66.6 Q 548.9 101.0 605.5 264.9 Z" fill="#A8C9DE" opacity="0.30"/><path d="M 811.8 302.4 Q 811.8 302.4 800.9 381.1 Q 790.0 459.8 701.5 493.0 Q 613.0 526.1 530.5 472.4 Q 448.0 418.8 469.0 320.4 Q 490.1 222.1 558.7 183.6 Q 627.3 145.1 685.8 164.4 Q 744.4 183.7 778.1 243.0 Z" fill="#5F8FB4" opacity="0.47"/><path d="M 714.0 431.6 Q 714.0 431.6 644.0 479.5 Q 574.0 527.4 505.0 609.8 Q 436.0 692.2 363.2 613.1 Q 290.4 534.0 317.6 453.8 Q 344.9 373.5 399.7 320.1 Q 454.6 266.6 540.2 253.7 Q 625.8 240.8 669.9 336.2 Z" fill="#22415B" opacity="0.22"/><path d="M 646.4 431.2 Q 646.4 431.2 624.3 547.4 Q 602.2 663.6 496.0 658.0 Q 389.8 652.5 357.1 567.2 Q 324.4 481.9 297.6 416.3 Q 270.7 350.6 341.3 327.8 Q 411.8 305.0 507.9 282.9 Q 604.0 260.9 625.2 346.0 Z" fill="#5F8FB4" opacity="0.52"/><rect width="900" height="900" fill="url(#v-reevolucion-ref-02-svg)"/><rect width="900" height="900" filter="url(#n-reevolucion-ref-02-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#22415B" opacity="0.55">REFERENCIA 02</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-reevolucion-textura-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-reevolucion-textura-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-reevolucion-textura-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-reevolucion-textura-02-svg)"/><path d="M 754.6 663.9 Q 754.6 663.9 738.0 752.7 Q 721.3 841.6 616.3 874.5 Q 511.3 907.3 426.6 848.0 Q 341.9 788.6 355.6 687.2 Q 369.3 585.8 452.8 554.1 Q 536.3 522.5 622.8 523.5 Q 709.4 524.6 732.0 594.2 Z" fill="#C6DCEA" opacity="0.41"/><path d="M 587.3 636.5 Q 587.3 636.5 585.6 763.2 Q 583.9 889.9 454.5 918.7 Q 325.1 947.5 214.0 849.8 Q 102.9 752.2 130.8 637.4 Q 158.6 522.7 251.0 469.7 Q 343.3 416.7 460.6 415.0 Q 577.8 413.4 582.6 525.0 Z" fill="#7FA8C6" opacity="0.54"/><path d="M 401.8 574.6 Q 401.8 574.6 353.6 633.6 Q 305.3 692.5 228.7 779.6 Q 152.0 866.7 86.9 774.3 Q 21.9 682.0 34.3 581.5 Q 46.8 480.9 104.3 430.3 Q 161.8 379.7 257.0 373.2 Q 352.3 366.8 377.0 470.7 Z" fill="#1B3247" opacity="0.45"/><path d="M 564.5 682.4 Q 564.5 682.4 482.7 766.0 Q 400.8 849.7 302.6 925.3 Q 204.5 1000.9 112.8 891.6 Q 21.2 782.3 24.4 679.5 Q 27.5 576.7 130.6 534.5 Q 233.7 492.4 304.2 532.7 Q 374.7 573.0 469.6 627.7 Z" fill="#7FA8C6" opacity="0.45"/><rect width="900" height="900" fill="url(#v-reevolucion-textura-02-svg)"/><rect width="900" height="900" filter="url(#n-reevolucion-textura-02-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#1B3247" opacity="0.55">TEXTURA · PET</text>
+</svg>

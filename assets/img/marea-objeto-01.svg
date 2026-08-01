@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-marea-objeto-01-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#E3EEF5"/>
+      <stop offset="1" stop-color="#A8C9DE"/>
+    </linearGradient>
+    <radialGradient id="v-marea-objeto-01-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#22415B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22415B" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-marea-objeto-01-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-marea-objeto-01-svg)"/><path d="M 764.9 589.0 Q 764.9 589.0 754.0 724.1 Q 743.0 859.2 631.9 802.2 Q 520.9 745.2 406.9 729.6 Q 292.9 714.1 339.8 605.3 Q 386.7 496.4 444.1 424.9 Q 501.5 353.4 608.8 364.9 Q 716.1 376.3 740.5 482.7 Z" fill="#A8C9DE" opacity="0.48"/><path d="M 663.9 513.4 Q 663.9 513.4 576.7 652.8 Q 489.5 792.2 321.6 880.1 Q 153.8 967.9 3.8 834.7 Q -146.3 701.5 -67.2 544.7 Q 11.9 388.0 89.5 266.8 Q 167.2 145.7 335.9 156.9 Q 504.6 168.1 584.3 340.7 Z" fill="#5F8FB4" opacity="0.53"/><path d="M 839.1 476.2 Q 839.1 476.2 805.2 564.5 Q 771.3 652.7 669.5 699.9 Q 567.7 747.0 483.8 655.0 Q 399.9 563.0 398.6 468.9 Q 397.3 374.9 494.5 370.9 Q 591.8 366.9 649.9 363.1 Q 708.1 359.4 773.6 417.8 Z" fill="#22415B" opacity="0.39"/><path d="M 520.3 505.8 Q 520.3 505.8 453.1 623.5 Q 385.9 741.2 258.9 826.1 Q 132.0 911.0 76.7 754.8 Q 21.5 598.7 -27.8 469.2 Q -77.1 339.7 28.7 248.7 Q 134.5 157.7 264.5 227.8 Q 394.6 297.9 457.4 401.8 Z" fill="#5F8FB4" opacity="0.50"/><rect width="900" height="900" fill="url(#v-marea-objeto-01-svg)"/><rect width="900" height="900" filter="url(#n-marea-objeto-01-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#22415B" opacity="0.55">OBJETO 01</text>
+</svg>

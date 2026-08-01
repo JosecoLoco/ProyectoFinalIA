@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="g-home-nota-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#F1EBDF"/>
+      <stop offset="1" stop-color="#DCCDB4"/>
+    </linearGradient>
+    <radialGradient id="v-home-nota-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#2A4257" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2A4257" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-home-nota-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g-home-nota-svg)"/><g opacity="0.28"><line x1="0.0" y1="0" x2="225.0" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="64.3" y1="0" x2="257.1" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="128.6" y1="0" x2="289.3" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="192.9" y1="0" x2="321.4" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="257.1" y1="0" x2="353.6" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="321.4" y1="0" x2="385.7" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="385.7" y1="0" x2="417.9" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="450.0" y1="0" x2="450.0" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="514.3" y1="0" x2="482.1" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="578.6" y1="0" x2="514.3" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="642.9" y1="0" x2="546.4" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="707.1" y1="0" x2="578.6" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="771.4" y1="0" x2="610.7" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="835.7" y1="0" x2="642.9" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="900.0" y1="0" x2="675.0" y2="900" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="0.0" x2="900" y2="63.0" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="81.8" x2="900" y2="132.5" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="163.6" x2="900" y2="202.1" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="245.5" x2="900" y2="271.6" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="327.3" x2="900" y2="341.2" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="409.1" x2="900" y2="410.7" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="490.9" x2="900" y2="480.3" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="572.7" x2="900" y2="549.8" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="654.5" x2="900" y2="619.4" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="736.4" x2="900" y2="688.9" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="818.2" x2="900" y2="758.5" stroke="#2A4257" stroke-width="1"/><line x1="0" y1="900.0" x2="900" y2="828.0" stroke="#2A4257" stroke-width="1"/></g><path d="M 719.8 541.3 Q 719.8 541.3 702.2 677.5 Q 684.7 813.7 527.1 886.4 Q 369.5 959.2 308.3 797.2 Q 247.0 635.3 234.3 536.5 Q 221.6 437.6 289.5 304.4 Q 357.3 171.2 500.8 251.2 Q 644.3 331.3 682.0 436.3 Z" fill="#A9C0D0" opacity="0.42"/><rect width="900" height="900" fill="url(#v-home-nota-svg)"/><rect width="900" height="900" filter="url(#n-home-nota-svg)" opacity="0.30"/><text x="40" y="868" font-family="ui-monospace, Menlo, monospace" font-size="23" letter-spacing="1.6" fill="#2A4257" opacity="0.55">ARCHIVO</text>
+</svg>

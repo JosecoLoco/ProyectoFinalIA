@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img">
+  <defs>
+    <linearGradient id="g-fragmentos-mood-02-svg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#EEF4F8"/>
+      <stop offset="1" stop-color="#C6DCEA"/>
+    </linearGradient>
+    <radialGradient id="v-fragmentos-mood-02-svg" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.55" stop-color="#1B3247" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1B3247" stop-opacity="0.22"/>
+    </radialGradient>
+    <filter id="n-fragmentos-mood-02-svg">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1100" height="760" fill="url(#g-fragmentos-mood-02-svg)"/><circle cx="550" cy="471" r="462" fill="#7FA8C6" opacity="0.55"/><circle cx="550" cy="471" r="286" fill="#1B3247" opacity="0.45"/><rect x="0" y="471" width="1100" height="289" fill="#C6DCEA" opacity="0.6"/><rect width="1100" height="760" fill="url(#v-fragmentos-mood-02-svg)"/><rect width="1100" height="760" filter="url(#n-fragmentos-mood-02-svg)" opacity="0.30"/><text x="50" y="722" font-family="ui-monospace, Menlo, monospace" font-size="29" letter-spacing="1.6" fill="#1B3247" opacity="0.55">MOOD 02</text>
+</svg>
